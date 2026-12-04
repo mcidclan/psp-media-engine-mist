@@ -95,7 +95,7 @@ static void mpegSc2MeLLI(struct MpegDMAC* const dmac) {
   dmac->lli[i].count = count;
   dmac->lli[i].next = 0;
   
-  sceMpegbase_BEA18F91((void*)dmac->lli);
+  sceMpegBasePESpacketCopy((void*)dmac->lli);
 }
 
 int h264StreamFrame(int fd, struct H264* const h264, int count) {
